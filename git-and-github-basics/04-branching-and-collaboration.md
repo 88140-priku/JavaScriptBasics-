@@ -5,7 +5,7 @@ When working on a project, especially in a team, having everyone edit the same m
 ---
 
 ## What is a Branch?
-
+$
 A **branch** in Git is an independent timeline of your project's history. It allows you to create a separate workspace where you can safely develop new features or fix bugs without affecting the stable, "live" version of your code.
 
 Think of it like creating a copy or a draft document: you can experiment as much as you want in your draft, and only combine it with the final document when it’s perfect.
@@ -17,7 +17,7 @@ main:    A --- B --- C --- F
                       \   /
 feature:               D --- E
 ```
-
+$
 _In this diagram:_
 
 - `A`, `B`, `C` are commits on the main timeline.
